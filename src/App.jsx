@@ -2,35 +2,37 @@
 import './App.css'
 
 const skills = [
-  'Python', 'C++', 'JavaScript', 'React', 'Node.js',
-  'Machine Learning', 'Deep Learning', 'LLMs',
-  'Git & GitHub', 'HTML & CSS'
+  { name: 'HTML5', category: 'STRUCTURE', description: 'Building clean web structures' },
+  { name: 'CSS3', category: 'STYLING', description: 'Modern layouts and animations' },
+  { name: 'JavaScript', category: 'PROGRAMMING', description: 'Interactive web experiences' },
+  { name: 'React.js', category: 'FRONTEND', description: 'Dynamic component-based UI' },
+  { name: 'Node.js', category: 'BACKEND', description: 'Server-side JavaScript' },
+  { name: 'Responsive Design', category: 'UI / UX', description: 'Mobile-friendly interfaces' },
+  { name: 'Git', category: 'DEVELOPMENT', description: 'Version control' },
+  { name: 'GitHub', category: 'COLLABORATION', description: 'Code and project management' }
 ]
 
 const projects = [
   {
     number: '01',
-    category: 'SOFTWARE ENGINEERING',
-    title: 'Crop Insurance Claim Engine',
-    description: 'A modular system designed to handle farmer enrolment, premium calculations, government subsidies and weather-triggered insurance claims.',
-    tech: ['Python', 'Data Processing', 'Software Engineering'],
-    status: 'IN DEVELOPMENT'
+    category: 'WEB DEVELOPMENT',
+    title: 'Project One',
+    description: 'A website focused on clean design, intuitive navigation and a smooth user experience.',
+    tech: ['HTML', 'CSS', 'JavaScript']
   },
   {
     number: '02',
-    category: 'COMPUTER VISION',
-    title: 'Visual Cube Assistant',
-    description: 'A collaborative hackathon project exploring computer vision and intelligent visual assistance.',
-    tech: ['AI', 'Computer Vision', 'Problem Solving'],
-    status: 'TEAM PROJECT'
+    category: 'REACT DEVELOPMENT',
+    title: 'Project Two',
+    description: 'An interactive web application built using reusable components and modern frontend techniques.',
+    tech: ['React', 'JavaScript', 'CSS']
   },
   {
     number: '03',
-    category: 'WEB DEVELOPMENT',
-    title: 'Personal Portfolio',
-    description: 'A personal digital space built to showcase my journey, technical interests and projects.',
-    tech: ['React', 'Vite', 'CSS'],
-    status: 'LIVE PROJECT'
+    category: 'FULL STACK DEVELOPMENT',
+    title: 'Project Three',
+    description: 'A web application exploring frontend experiences and backend functionality.',
+    tech: ['React', 'Node.js', 'JavaScript']
   }
 ]
 
@@ -41,12 +43,14 @@ function App() {
         <div className="glow glow-one"></div>
         <div className="glow glow-two"></div>
         <div className="glow glow-three"></div>
+        <div className="glow glow-four"></div>
         <div className="starfield"></div>
         <div className="grid-overlay"></div>
       </div>
 
       <nav className="navbar">
-        <a href="#home" className="brand">AA<span>.</span></a>
+        <a href="#home" className="brand">MS<span>.</span></a>
+
         <div className="nav-links">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
@@ -60,22 +64,30 @@ function App() {
           <div className="hero-content">
             <div className="availability">
               <span className="status-dot"></span>
-              BUILDING · LEARNING · INNOVATING
+              ASPIRING WEB DEVELOPER
             </div>
 
             <p className="hero-pretitle">HELLO, I'M</p>
-            <h1>Ayaan<br /><span>Asif.</span></h1>
+
+            {/* This is the ONLY place the full name appears */}
+            <h1>
+              Mohammed
+              <br />
+              <span>Safwan.</span>
+            </h1>
 
             <div className="hero-role">
               <span className="role-line"></span>
-              AI ENGINEER <span className="role-divider">/</span>
-              TECHNOLOGY ENTHUSIAST
+              WEB DEVELOPER
+              <span className="role-divider">/</span>
+              CREATIVE BUILDER
             </div>
 
             <p className="hero-description">
-              Exploring the intersection of artificial intelligence,
-              software engineering and creativity.
-              Building ideas into meaningful technology.
+              I enjoy turning ideas into beautiful digital experiences.
+              Exploring modern web technologies, building interactive
+              interfaces and creating websites that look great and
+              work beautifully.
             </p>
 
             <div className="hero-buttons">
@@ -88,9 +100,10 @@ function App() {
             </div>
 
             <div className="hero-location">
-              <span>⌖</span> BENGALURU, INDIA
+              <span>⌖</span>
+              WEB DEVELOPMENT
               <span className="location-divider">|</span>
-              COMPUTER SCIENCE & DATA SCIENCE
+              DESIGN · CODE · CREATE
             </div>
           </div>
 
@@ -98,63 +111,90 @@ function App() {
             <div className="orbit orbit-outer"></div>
             <div className="orbit orbit-middle"></div>
             <div className="orbit orbit-inner"></div>
+
             <div className="orbit-core">
               <div className="core-glow"></div>
-              <span>AI</span>
+              <span>&lt;/&gt;</span>
             </div>
-            <div className="orbit-label label-top">INTELLIGENCE</div>
-            <div className="orbit-label label-bottom">INNOVATION</div>
+
+            <div className="orbit-label label-top">CREATIVITY</div>
+            <div className="orbit-label label-bottom">DEVELOPMENT</div>
+
             <div className="orbit-dot dot-one"></div>
             <div className="orbit-dot dot-two"></div>
             <div className="orbit-dot dot-three"></div>
           </div>
 
           <div className="scroll-indicator">
-            <span></span> SCROLL TO EXPLORE
+            <span></span>
+            SCROLL TO EXPLORE
           </div>
+
+          <div className="hero-index">01 — 04</div>
         </section>
 
         <section className="section about-section" id="about">
           <div className="section-heading">
-            <span className="section-number">01 / ABOUT</span>
-            <h2>Curiosity drives.<br /><span>Technology empowers.</span></h2>
+            <span className="section-number">01 / ABOUT ME</span>
+            <h2>
+              Building for the web.
+              <br />
+              <span>Driven by curiosity.</span>
+            </h2>
           </div>
 
           <div className="about-content">
             <p className="about-lead">
-              I'm <strong>Ayaan Asif</strong>, a Computer Science and
-              Data Science student at Atria Institute of Technology,
-              Bengaluru, with a growing passion for artificial intelligence.
+              I'm <strong>Mohammed Safwan</strong>, an aspiring Web Developer
+              passionate about creating modern, responsive and
+              user-friendly digital experiences.
             </p>
+
             <p>
-              I'm interested in understanding how intelligent systems work,
-              developing software and turning complex problems into practical
-              solutions. I'm continuously learning and experimenting with
-              emerging technologies.
+              I enjoy bringing design and technology together.
+              From writing clean code to building interactive
+              interfaces, I love exploring every part of web development.
             </p>
+
             <p>
-              My ambition is to become an AI Engineer who builds useful,
-              reliable and impactful technology.
+              I'm continuously improving my skills, experimenting
+              with new technologies and building projects that
+              turn creative ideas into reality.
             </p>
+
+            <div className="about-tags">
+              <span>CREATIVE THINKING</span>
+              <span>CONTINUOUS LEARNING</span>
+              <span>PROBLEM SOLVING</span>
+            </div>
           </div>
         </section>
 
         <section className="section skills-section" id="skills">
           <div className="section-heading">
-            <span className="section-number">02 / TECHNOLOGIES</span>
-            <h2>My technical <span>universe.</span></h2>
+            <span className="section-number">02 / MY TOOLKIT</span>
+            <h2>
+              My technical
+              <br />
+              <span>universe.</span>
+            </h2>
             <p className="section-subtitle">
-              Tools and technologies I'm learning and exploring.
+              Technologies and tools I use to bring web experiences to life.
             </p>
           </div>
 
           <div className="skills-grid">
             {skills.map((skill, index) => (
-              <div className="skill-card" key={skill}>
-                <span className="skill-index">
-                  {String(index + 1).padStart(2, '0')}
-                </span>
-                <span>{skill}</span>
+              <div className="skill-card" key={skill.name}>
+                <div className="skill-card-top">
+                  <span className="skill-index">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <span className="skill-category">{skill.category}</span>
+                </div>
+
+                <h3>{skill.name}</h3>
+                <p>{skill.description}</p>
                 <span className="skill-arrow">↗</span>
               </div>
             ))}
@@ -164,30 +204,36 @@ function App() {
         <section className="section projects-section" id="projects">
           <div className="section-heading">
             <span className="section-number">03 / SELECTED WORK</span>
-            <h2>Ideas into <span>reality.</span></h2>
+            <h2>
+              Ideas into
+              <br />
+              <span>reality.</span>
+            </h2>
             <p className="section-subtitle">
-              A selection of projects and experiments from my journey.
+              A showcase of projects, experiments and my development journey.
             </p>
           </div>
 
           <div className="projects-grid">
-            {projects.map(project => (
+            {projects.map((project) => (
               <article className="project-card" key={project.number}>
                 <div className="project-top">
                   <span className="project-number">{project.number}</span>
-                  <span className="project-status">{project.status}</span>
+                  <span className="project-status">FEATURED PROJECT</span>
                 </div>
+
                 <p className="project-category">{project.category}</p>
                 <h3>{project.title}</h3>
                 <p className="project-description">{project.description}</p>
+
                 <div className="project-tech">
-                  {project.tech.map(item => (
-                    <span key={item}>{item}</span>
+                  {project.tech.map((tech) => (
+                    <span key={tech}>{tech}</span>
                   ))}
                 </div>
+
                 <div className="project-bottom">
-                  <span>PROJECT DETAILS</span>
-                  <span>↗</span>
+                  <span>PROJECT SHOWCASE</span>
                 </div>
               </article>
             ))}
@@ -197,11 +243,18 @@ function App() {
         <section className="contact-section" id="contact">
           <span className="section-number">04 / GET IN TOUCH</span>
           <p className="contact-eyebrow">HAVE AN IDEA?</p>
-          <h2>Let's build something<br /><span>extraordinary.</span></h2>
+
+          <h2>
+            Let's build
+            <br />
+            <span>something great.</span>
+          </h2>
+
           <p>
-            Interested in technology, AI or collaborating on an interesting
-            project? I'd love to connect.
+            Interested in collaborating, discussing ideas or building
+            something interesting? I'd love to connect.
           </p>
+
           <a href="mailto:YOUR_EMAIL@example.com" className="button-primary">
             Get in touch ↗
           </a>
@@ -209,9 +262,9 @@ function App() {
       </main>
 
       <footer className="footer">
-        <a href="#home" className="brand">AA<span>.</span></a>
-        <p>DESIGNED & BUILT BY AYAAN ASIF</p>
-        <span>© 2026</span>
+        <a href="#home" className="brand">MS<span>.</span></a>
+        <p>DESIGNED & BUILT BY MOHAMMED SAFWAN</p>
+        <a href="#home" className="back-top">BACK TO TOP ↑</a>
       </footer>
     </div>
   )
